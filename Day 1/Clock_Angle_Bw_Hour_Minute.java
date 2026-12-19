@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Problem4 {
+public class Clock_Angle_Bw_Hour_Minute {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter Hour: ");
